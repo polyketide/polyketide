@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Helvetica, Arial, sans-serif" font-size="11.5">
+  <rect width="880" height="330" fill="#ffffff"/>
+  <text x="22" y="27" font-size="15" font-weight="bold" fill="#0f172a">polyketide — Local-First Scientific Python Stack (Flag, Never Fabricate)</text>
+  <text x="22" y="45" font-size="11" fill="#475569">12 modular open-source packages spanning active-site chemistry, protein engineering, bench assays, and artifact integrity</text>
+
+  <!-- Pillar 1: Small Molecules & Active Sites -->
+  <rect x="22" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="22" y="62" width="202" height="30" rx="8" fill="#0f766e"/>
+  <rect x="22" y="80" width="202" height="12" fill="#0f766e"/>
+  <text x="123" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">1. Chemistry &amp; Active Sites</text>
+
+  <rect x="34" y="104" width="178" height="50" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="44" y="121" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">molcharge</text>
+  <text x="44" y="136" font-size="9.6" fill="#475569">Z(pH), ionisable pKa &amp; pI</text>
+  <text x="44" y="148" font-size="9" fill="#64748b">RDKit + Dimorphite-DL</text>
+
+  <rect x="34" y="162" width="178" height="56" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="44" y="179" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">catgeom</text>
+  <text x="44" y="194" font-size="9.6" fill="#475569">RMSD, CIP, metal, NAC sweep,</text>
+  <text x="44" y="207" font-size="9.6" fill="#475569">Burgi-Dunitz &amp; prochiral face</text>
+
+  <rect x="34" y="226" width="178" height="50" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="44" y="243" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">ligplot2d</text>
+  <text x="44" y="258" font-size="9.6" fill="#475569">2D pocket H-bond/contact SVG</text>
+  <text x="44" y="270" font-size="9" fill="#64748b">gemmi + RDKit + SciPy</text>
+
+  <!-- Pillar 2: Protein Design & Structure Figures -->
+  <rect x="236" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="236" y="62" width="202" height="30" rx="8" fill="#1d4ed8"/>
+  <rect x="236" y="80" width="202" height="12" fill="#1d4ed8"/>
+  <text x="337" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">2. Design &amp; Structure Art</text>
+
+  <rect x="248" y="104" width="178" height="56" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="258" y="121" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">lownbo</text>
+  <text x="258" y="136" font-size="9.6" fill="#475569">Low-N GP+EI, LOO-R2 ablation</text>
+  <text x="258" y="149" font-size="9.6" fill="#475569">&amp; 2-wave regional recombination</text>
+
+  <rect x="248" y="168" width="178" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="258" y="185" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">prottopo</text>
+  <text x="258" y="200" font-size="9.6" fill="#475569">Orthogonal fold topology &amp;</text>
+  <text x="258" y="213" font-size="9.6" fill="#475569">ESPript MSA SVGs (stdlib)</text>
+
+  <rect x="248" y="228" width="178" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="258" y="245" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">pymol-figure-kit</text>
+  <text x="258" y="260" font-size="9.6" fill="#475569">Headless pocket cutaway &amp; gates</text>
+
+  <!-- Pillar 3: Bench Cloning, Kinetics & Instrument I/O -->
+  <rect x="450" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="450" y="62" width="202" height="30" rx="8" fill="#b45309"/>
+  <rect x="450" y="80" width="202" height="12" fill="#b45309"/>
+  <text x="551" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">3. Wet-Lab &amp; Biophysics</text>
+
+  <rect x="462" y="102" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="472" y="118" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">enzfit</text>
+  <text x="522" y="118" font-size="9" fill="#64748b">(stdlib)</text>
+  <text x="472" y="133" font-size="9.4" fill="#475569">Joint MM CI, ICH M10 &amp; 9 biophys</text>
+
+  <rect x="462" y="147" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="472" y="163" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">labio</text>
+  <text x="516" y="163" font-size="9" fill="#64748b">(NumPy)</text>
+  <text x="472" y="178" font-size="9.4" fill="#475569">Prism, DSF Tm, HPLC SNIP &amp; EMF</text>
+
+  <rect x="462" y="192" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="472" y="208" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">protbench</text>
+  <text x="545" y="208" font-size="9" fill="#64748b">(stdlib)</text>
+  <text x="472" y="223" font-size="9.4" fill="#475569">Seq preflight, A280 &amp; .ab1 QC</text>
+
+  <rect x="462" y="237" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="472" y="253" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">clonebench</text>
+  <text x="552" y="253" font-size="9" fill="#64748b">(stdlib)</text>
+  <text x="472" y="268" font-size="9.4" fill="#475569">NN Tm, SDM primers &amp; SnapGene</text>
+
+  <!-- Pillar 4: Reproducibility & Zero-Egress Guards -->
+  <rect x="664" y="62" width="194" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="664" y="62" width="194" height="30" rx="8" fill="#334155"/>
+  <rect x="664" y="80" width="194" height="12" fill="#334155"/>
+  <text x="761" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">4. Integrity &amp; Confinement</text>
+
+  <rect x="676" y="104" width="170" height="78" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="686" y="121" font-size="11" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">artifactaudit</text>
+  <text x="686" y="137" font-size="9.5" fill="#475569">Cross-ref &amp; claim audit,</text>
+  <text x="686" y="151" font-size="9.5" fill="#475569">per-hop egress allowlist,</text>
+  <text x="686" y="165" font-size="9.5" fill="#475569">5-state literature batches</text>
+
+  <rect x="676" y="192" width="170" height="84" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="686" y="209" font-size="11" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">guardset</text>
+  <text x="686" y="225" font-size="9.5" fill="#475569">7 pre-commit LLM guards,</text>
+  <text x="686" y="239" font-size="9.5" fill="#475569">non-zero denominator gate</text>
+  <text x="686" y="253" font-size="9.5" fill="#475569">&amp; self-failing health checks</text>
+
+  <text x="22" y="312" font-size="10.5" fill="#64748b">7 of 12 packages require zero third-party runtime dependencies · All 12 run continuous Python 3.10 / 3.12 CI with self-failing controls</text>
+</svg>

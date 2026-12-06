@@ -4,6 +4,8 @@ Deterministic Python tooling for enzymology, protein engineering, structural bio
 
 Every package below is built around local/offline execution over sensitive research data, explicit refusal when inputs are insufficient (`flag, never fabricate`), and self-tests that verify the checks can still fail.
 
+![polyketide open-source scientific Python toolkit map](assets/toolkit_map.svg)
+
 ## Open-Source Research Tooling
 
 | Repository | Focus | Dependencies | CI |
