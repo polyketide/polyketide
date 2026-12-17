@@ -1,92 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="Helvetica, Arial, sans-serif" font-size="11.5">
-  <rect width="880" height="330" fill="#ffffff"/>
-  <text x="22" y="27" font-size="15" font-weight="bold" fill="#0f172a">polyketide — Local-First Scientific Python Stack (Flag, Never Fabricate)</text>
-  <text x="22" y="45" font-size="11" fill="#475569">12 modular open-source packages spanning active-site chemistry, protein engineering, bench assays, and artifact integrity</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="456" viewBox="0 0 980 456" font-family="Helvetica, Arial, sans-serif" font-size="11.5">
+  <rect width="980" height="456" fill="#ffffff"/>
 
-  <!-- Pillar 1: Small Molecules & Active Sites -->
-  <rect x="22" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="22" y="62" width="202" height="30" rx="8" fill="#0f766e"/>
-  <rect x="22" y="80" width="202" height="12" fill="#0f766e"/>
-  <text x="123" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">1. Chemistry &amp; Active Sites</text>
+  <!-- Header (outer margin >= 28 px all 4 sides) -->
+  <text x="30" y="42" font-size="16" font-weight="bold" fill="#0f172a">polyketide — Local-First Scientific Python Stack (Flag, Never Fabricate)</text>
+  <text x="30" y="61" font-size="11.2" fill="#475569">15 modular open-source research repositories spanning mechanisms, active-site chemistry, structure art, wet-lab assays, and integrity</text>
 
-  <rect x="34" y="104" width="178" height="50" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="44" y="121" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">molcharge</text>
-  <text x="44" y="136" font-size="9.6" fill="#475569">Z(pH), ionisable pKa &amp; pI</text>
-  <text x="44" y="148" font-size="9" fill="#64748b">RDKit + Dimorphite-DL</text>
+  <!-- Pillar 1: Chemistry, Mechanisms & Active Sites (x=30..250, w=220) -->
+  <rect x="30" y="78" width="220" height="314" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="30" y="78" width="220" height="30" rx="8" fill="#0f766e"/>
+  <rect x="30" y="96" width="220" height="12" fill="#0f766e"/>
+  <text x="140" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">1. Chemistry &amp; Mechanisms</text>
 
-  <rect x="34" y="162" width="178" height="56" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="44" y="179" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">catgeom</text>
-  <text x="44" y="194" font-size="9.6" fill="#475569">RMSD, CIP, metal, NAC sweep,</text>
-  <text x="44" y="207" font-size="9.6" fill="#475569">Burgi-Dunitz &amp; prochiral face</text>
+  <rect x="42" y="118" width="196" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="51" y="135" font-size="9.7" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">chemdraw-mechanism-skill</text>
+  <text x="51" y="150" font-size="9.2" fill="#475569">Curved arrows, stereo gate &amp; CDXML</text>
+  <text x="51" y="161" font-size="8.4" fill="#64748b">RDKit + Pillow + PyMuPDF (MIT)</text>
 
-  <rect x="34" y="226" width="178" height="50" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="44" y="243" font-size="11" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">ligplot2d</text>
-  <text x="44" y="258" font-size="9.6" fill="#475569">2D pocket H-bond/contact SVG</text>
-  <text x="44" y="270" font-size="9" fill="#64748b">gemmi + RDKit + SciPy</text>
+  <rect x="42" y="172" width="196" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="51" y="189" font-size="10.4" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">mechstage-db</text>
+  <rect x="166" y="178" width="64" height="14" rx="7" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="198" y="188" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#166534">Live Explorer</text>
+  <text x="51" y="204" font-size="9.2" fill="#475569">1,378 replay-verified mechanisms</text>
+  <text x="51" y="215" font-size="8.4" fill="#64748b">SQLite/FTS5 CLI · stdlib only</text>
 
-  <!-- Pillar 2: Protein Design & Structure Figures -->
-  <rect x="236" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="236" y="62" width="202" height="30" rx="8" fill="#1d4ed8"/>
-  <rect x="236" y="80" width="202" height="12" fill="#1d4ed8"/>
-  <text x="337" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">2. Design &amp; Structure Art</text>
+  <rect x="42" y="226" width="196" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="51" y="243" font-size="10.4" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">molcharge</text>
+  <rect x="180" y="232" width="50" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="205" y="242" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">CLI + SVG</text>
+  <text x="51" y="258" font-size="9.2" fill="#475569">Z(pH), ionisable pKa &amp; pI curves</text>
+  <text x="51" y="269" font-size="8.4" fill="#64748b">RDKit + Dimorphite-DL</text>
 
-  <rect x="248" y="104" width="178" height="56" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="258" y="121" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">lownbo</text>
-  <text x="258" y="136" font-size="9.6" fill="#475569">Low-N GP+EI, LOO-R2 ablation</text>
-  <text x="258" y="149" font-size="9.6" fill="#475569">&amp; 2-wave regional recombination</text>
+  <rect x="42" y="280" width="196" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="51" y="297" font-size="10.4" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">catgeom</text>
+  <rect x="184" y="286" width="46" height="14" rx="7" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="207" y="296" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#166534">Live UI</text>
+  <text x="51" y="312" font-size="9.2" fill="#475569">CIP, metal, NAC &amp; Burgi-Dunitz</text>
+  <text x="51" y="323" font-size="8.4" fill="#64748b">RDKit · interactive --html</text>
 
-  <rect x="248" y="168" width="178" height="52" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="258" y="185" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">prottopo</text>
-  <text x="258" y="200" font-size="9.6" fill="#475569">Orthogonal fold topology &amp;</text>
-  <text x="258" y="213" font-size="9.6" fill="#475569">ESPript MSA SVGs (stdlib)</text>
+  <rect x="42" y="334" width="196" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="51" y="351" font-size="10.4" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">ligplot2d</text>
+  <rect x="184" y="340" width="46" height="14" rx="7" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="207" y="350" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#166534">Live UI</text>
+  <text x="51" y="366" font-size="9.2" fill="#475569">2D pocket H-bond &amp; contact SVGs</text>
+  <text x="51" y="377" font-size="8.4" fill="#64748b">gemmi + RDKit + NumPy + SciPy</text>
 
-  <rect x="248" y="228" width="178" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="258" y="245" font-size="11" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">pymol-figure-kit</text>
-  <text x="258" y="260" font-size="9.6" fill="#475569">Headless pocket cutaway &amp; gates</text>
+  <!-- Pillar 2: Design & Structure Art (x=264..484, w=220) -->
+  <rect x="264" y="78" width="220" height="314" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="264" y="78" width="220" height="30" rx="8" fill="#1d4ed8"/>
+  <rect x="264" y="96" width="220" height="12" fill="#1d4ed8"/>
+  <text x="374" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">2. Design &amp; Structure Art</text>
 
-  <!-- Pillar 3: Bench Cloning, Kinetics & Instrument I/O -->
-  <rect x="450" y="62" width="202" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="450" y="62" width="202" height="30" rx="8" fill="#b45309"/>
-  <rect x="450" y="80" width="202" height="12" fill="#b45309"/>
-  <text x="551" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">3. Wet-Lab &amp; Biophysics</text>
+  <rect x="276" y="118" width="196" height="82" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="285" y="137" font-size="10.8" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">lownbo</text>
+  <rect x="410" y="126" width="54" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="437" y="136" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">CLI + JSON</text>
+  <text x="285" y="155" font-size="9.3" fill="#475569">Low-N GP+EI &amp; LOO-R2 ablation</text>
+  <text x="285" y="170" font-size="9.3" fill="#475569">ParEGO &amp; 2-wave recombination</text>
+  <text x="285" y="187" font-size="8.6" fill="#64748b">NumPy + SciPy + scikit-learn</text>
 
-  <rect x="462" y="102" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="472" y="118" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">enzfit</text>
-  <text x="522" y="118" font-size="9" fill="#64748b">(stdlib)</text>
-  <text x="472" y="133" font-size="9.4" fill="#475569">Joint MM CI, ICH M10 &amp; 9 biophys</text>
+  <rect x="276" y="210" width="196" height="82" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="285" y="229" font-size="10.8" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">prottopo</text>
+  <rect x="406" y="218" width="58" height="14" rx="7" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="435" y="228" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#1e40af">Live WASM</text>
+  <text x="285" y="247" font-size="9.3" fill="#475569">Dijkstra orthogonal fold topology</text>
+  <text x="285" y="262" font-size="9.3" fill="#475569">ESPript-style annotated MSA SVGs</text>
+  <text x="285" y="279" font-size="8.6" fill="#64748b">Standard library only · --html</text>
 
-  <rect x="462" y="147" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="472" y="163" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">labio</text>
-  <text x="516" y="163" font-size="9" fill="#64748b">(NumPy)</text>
-  <text x="472" y="178" font-size="9.4" fill="#475569">Prism, DSF Tm, HPLC SNIP &amp; EMF</text>
+  <rect x="276" y="302" width="196" height="80" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="285" y="321" font-size="10.4" font-weight="bold" fill="#1d4ed8" font-family="Menlo, Consolas, monospace">pymol-figure-kit</text>
+  <rect x="402" y="310" width="62" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="433" y="320" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">Headless CLI</text>
+  <text x="285" y="339" font-size="9.3" fill="#475569">6-stage 3-ray autofig &amp; pocket cuts</text>
+  <text x="285" y="354" font-size="9.3" fill="#475569">Measured geometry gates &amp; .pse audit</text>
+  <text x="285" y="370" font-size="8.6" fill="#64748b">PyMOL + NumPy + Pillow · --html</text>
 
-  <rect x="462" y="192" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="472" y="208" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">protbench</text>
-  <text x="545" y="208" font-size="9" fill="#64748b">(stdlib)</text>
-  <text x="472" y="223" font-size="9.4" fill="#475569">Seq preflight, A280 &amp; .ab1 QC</text>
+  <!-- Pillar 3: Wet-Lab & Biophysics (x=498..718, w=220) -->
+  <rect x="498" y="78" width="220" height="314" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="498" y="78" width="220" height="30" rx="8" fill="#b45309"/>
+  <rect x="498" y="96" width="220" height="12" fill="#b45309"/>
+  <text x="608" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">3. Wet-Lab &amp; Biophysics</text>
 
-  <rect x="462" y="237" width="178" height="40" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="472" y="253" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">clonebench</text>
-  <text x="552" y="253" font-size="9" fill="#64748b">(stdlib)</text>
-  <text x="472" y="268" font-size="9.4" fill="#475569">NN Tm, SDM primers &amp; SnapGene</text>
+  <rect x="510" y="118" width="196" height="59" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="519" y="136" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">enzfit</text>
+  <rect x="640" y="125" width="58" height="14" rx="7" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="669" y="135" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#1e40af">Live WASM</text>
+  <text x="519" y="153" font-size="9.3" fill="#475569">Joint MM CI, ICH M10 &amp; 9 biophys</text>
+  <text x="519" y="167" font-size="8.5" fill="#64748b">Standard library only · --html</text>
 
-  <!-- Pillar 4: Reproducibility & Zero-Egress Guards -->
-  <rect x="664" y="62" width="194" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="664" y="62" width="194" height="30" rx="8" fill="#334155"/>
-  <rect x="664" y="80" width="194" height="12" fill="#334155"/>
-  <text x="761" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">4. Integrity &amp; Confinement</text>
+  <rect x="510" y="185" width="196" height="59" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="519" y="203" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">labio</text>
+  <rect x="644" y="192" width="54" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="671" y="202" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">CLI + JSON</text>
+  <text x="519" y="220" font-size="9.3" fill="#475569">Prism, DSF Tm, HPLC SNIP &amp; EMF</text>
+  <text x="519" y="234" font-size="8.5" fill="#64748b">NumPy · zero-GUI parsers</text>
 
-  <rect x="676" y="104" width="170" height="78" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="686" y="121" font-size="11" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">artifactaudit</text>
-  <text x="686" y="137" font-size="9.5" fill="#475569">Cross-ref &amp; claim audit,</text>
-  <text x="686" y="151" font-size="9.5" fill="#475569">per-hop egress allowlist,</text>
-  <text x="686" y="165" font-size="9.5" fill="#475569">5-state literature batches</text>
+  <rect x="510" y="252" width="196" height="59" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="519" y="270" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">protbench</text>
+  <rect x="640" y="259" width="58" height="14" rx="7" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="669" y="269" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#1e40af">Live WASM</text>
+  <text x="519" y="287" font-size="9.3" fill="#475569">Seq preflight, A280 &amp; .ab1 QC</text>
+  <text x="519" y="301" font-size="8.5" fill="#64748b">Standard library only · --html</text>
 
-  <rect x="676" y="192" width="170" height="84" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="686" y="209" font-size="11" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">guardset</text>
-  <text x="686" y="225" font-size="9.5" fill="#475569">7 pre-commit LLM guards,</text>
-  <text x="686" y="239" font-size="9.5" fill="#475569">non-zero denominator gate</text>
-  <text x="686" y="253" font-size="9.5" fill="#475569">&amp; self-failing health checks</text>
+  <rect x="510" y="319" width="196" height="63" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="519" y="337" font-size="10.8" font-weight="bold" fill="#b45309" font-family="Menlo, Consolas, monospace">clonebench</text>
+  <rect x="640" y="326" width="58" height="14" rx="7" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="669" y="336" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#1e40af">Live WASM</text>
+  <text x="519" y="354" font-size="9.3" fill="#475569">NN Tm, SDM primers &amp; SnapGene</text>
+  <text x="519" y="368" font-size="8.5" fill="#64748b">Standard library only · --html</text>
 
-  <text x="22" y="312" font-size="10.5" fill="#64748b">7 of 12 packages require zero third-party runtime dependencies · All 12 run continuous Python 3.10 / 3.12 CI with self-failing controls</text>
+  <!-- Pillar 4: Literature, Integrity & Confinement (x=732..950, w=218) -->
+  <rect x="732" y="78" width="218" height="314" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="732" y="78" width="218" height="30" rx="8" fill="#334155"/>
+  <rect x="732" y="96" width="218" height="12" fill="#334155"/>
+  <text x="841" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">4. Literature &amp; Integrity</text>
+
+  <rect x="744" y="118" width="194" height="82" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="753" y="137" font-size="10.6" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">scholarpipe</text>
+  <rect x="876" y="126" width="54" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="903" y="136" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">stdlib CLI</text>
+  <text x="753" y="155" font-size="9.3" fill="#475569">Lawful OA intake &amp; SHA-256 archive</text>
+  <text x="753" y="170" font-size="9.3" fill="#475569">PDF-to-MD &amp; manuscript diffing</text>
+  <text x="753" y="187" font-size="8.6" fill="#64748b">Standard library only · offline-first</text>
+
+  <rect x="744" y="210" width="194" height="82" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="753" y="229" font-size="10.4" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">artifactaudit</text>
+  <rect x="872" y="218" width="58" height="14" rx="7" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="901" y="228" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#1e40af">Live WASM</text>
+  <text x="753" y="247" font-size="9.3" fill="#475569">Cross-ref, SI reconcile &amp; claim audit</text>
+  <text x="753" y="262" font-size="9.3" fill="#475569">Egress allowlist &amp; citation graph</text>
+  <text x="753" y="279" font-size="8.6" fill="#64748b">Standard library only · --html</text>
+
+  <rect x="744" y="302" width="194" height="80" rx="5" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="753" y="321" font-size="10.8" font-weight="bold" fill="#334155" font-family="Menlo, Consolas, monospace">guardset</text>
+  <rect x="880" y="310" width="50" height="14" rx="7" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="905" y="320" text-anchor="middle" font-size="7.6" font-weight="bold" fill="#475569">Git Hook</text>
+  <text x="753" y="339" font-size="9.3" fill="#475569">7 pre-commit LLM repo guards</text>
+  <text x="753" y="354" font-size="9.3" fill="#475569">Non-zero denominator &amp; self-fail CI</text>
+  <text x="753" y="370" font-size="8.6" fill="#64748b">Standard library only</text>
+
+  <!-- Footer (bottom margin >= 30 px) -->
+  <text x="30" y="422" font-size="10.5" fill="#64748b">8 of 15 packages require zero third-party runtime dependencies · 8 live zero-install browser apps/portals · All 15 run continuous CI with self-failing controls</text>
 </svg>
